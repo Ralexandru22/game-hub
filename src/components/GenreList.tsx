@@ -4,13 +4,17 @@ import {
   List,
   ListItem,
   ListRoot,
+  Spinner,
   Text,
 } from "@chakra-ui/react";
 import useGenres from "../hooks/useGenres";
 import getCroppedImageUrl from "../services/image-url";
 
 const GenreList = () => {
-  const { data } = useGenres();
+  const { data, isLoading } = useGenres();
+
+  if (isLoading) return <Spinner />;
+
   return (
     <ListRoot>
       {data.map((genre) => (
