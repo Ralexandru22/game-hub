@@ -1,6 +1,7 @@
 import {
   Button,
   ButtonGroup,
+  Flex,
   Grid,
   GridItem,
   HStack,
@@ -44,7 +45,7 @@ function App() {
         />
       </GridItem>
       <GridItem area="main">
-        <HStack gap={5} marginBottom={5}>
+        <Flex gap={5} marginBottom={5}>
           <PlatformSelecter
             selectedPlatform={gameQuery.platform}
             onSelectPlatform={(platform) =>
@@ -57,7 +58,7 @@ function App() {
               setGameQuery({ ...gameQuery, sortOrder })
             }
           />
-        </HStack>
+        </Flex>
         <GameGrid gameQuery={gameQuery} />
       </GridItem>
     </Grid>
