@@ -6,7 +6,7 @@ const ColorModeSwitch = () => {
 
   return (
     <HStack>
-      <Text>Dark Mode</Text>
+      <Text whiteSpace={"nowrap"}>Dark Mode</Text>
       <Switch.Root
         colorPalette="purple"
         checked={resolvedTheme === "dark"}
