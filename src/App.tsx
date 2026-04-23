@@ -15,6 +15,7 @@ import { Genre } from "./hooks/useGenres";
 import PlatformSelecter from "./components/PlatformSelecter";
 import { Platform } from "./hooks/useGames";
 import SortSelector from "./components/SortSelector";
+import GameHeading from "./components/GameHeading";
 
 export interface GameQuery {
   genre: Genre | null;
@@ -48,6 +49,7 @@ function App() {
         />
       </GridItem>
       <GridItem area="main">
+        <GameHeading gameQuery={gameQuery} />
         <Flex gap={5} marginBottom={5}>
           <PlatformSelecter
             selectedPlatform={gameQuery.platform}
