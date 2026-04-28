@@ -10,7 +10,9 @@ const ColorModeSwitch = () => {
       <Switch.Root
         colorPalette="purple"
         checked={resolvedTheme === "dark"}
-        onCheckedChange={(e) => setTheme(e.checked ? "dark" : "light")}
+        onCheckedChange={(e: { checked: boolean }) =>
+          setTheme(e.checked ? "dark" : "light")
+        }
       >
         <Switch.HiddenInput />
         <Switch.Control>
